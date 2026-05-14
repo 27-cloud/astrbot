@@ -1,0 +1,10 @@
+{
+    "skills": {
+        "my-qq-skill": {
+            "active": true
+        },
+        "auto-upload-skill": {
+            "active": true
+        }
+    }
+}

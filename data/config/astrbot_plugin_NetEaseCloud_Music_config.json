@@ -1,0 +1,18 @@
+﻿{
+  "features": {
+    "music_select": true,
+    "select_wait_time": 30,
+    "search_limit": 5
+  },
+  "network": {
+    "proxy_url": "",
+    "is_qq_platform": true
+  },
+  "message_templates": {
+    "play_success": "已为您播放《{title}》",
+    "select_success": "这就为您播放第 {index} 首：《{title}》",
+    "select_error": "点歌序号只能在 1 到 {max_idx} 之间，请重新输入",
+    "select_cancel": "回复内容非法，已取消点歌操作",
+    "timeout_auto_play": "点歌超时，已为您自动播放第一首：《{title}》"
+  }
+}

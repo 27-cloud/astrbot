@@ -1,0 +1,20 @@
+﻿{
+    "api_key": [],
+    "api_base_url": "https://generativelanguage.googleapis.com",
+    "model": "gemini-2.0-flash",
+    "random_api_key_selection": false,
+    "screenshot_api_base": [
+        "https://screenshotsnap.com/api/screenshot",
+        "https://api.screenshotmachine.com",
+        "https://shot.screenshotapi.net/screenshot"
+    ],
+    "screenshot_format": "webp",
+    "screenshot_width": 1080,
+    "screenshot_height": 2160,
+    "moderation_before_image_send": false,
+    "fetch_timeout_seconds": 20,
+    "fetch_user_agent": "Mozilla/5.0 AstrBot",
+    "fetch_max_chars": 20000,
+    "screenshot_retry_rounds": 2,
+    "webshot_analyze_with_gemini": true
+}
